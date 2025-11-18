@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SuperTankHistory</string>
+    <string name="hero1">T-90M</string>
+    <string name="description1">Русский обт танк легкий танк по сравнению с другими</string>
+    <string name="hero2">Abrams</string>
+    <string name="description2">Американский обт танк самый эффективное вооружение</string>
+    <string name="hero3">Leopard 2</string>
+    <string name="description3">Германский обт танк самый быстрый танк среди своих со братьев стран</string>
+    <string name="hero4">Challenger2</string>
+    <string name="description4">Британский обт танк самый защищённый танк</string>
+    <string name="hero5">T-14 Армата</string>
+    <string name="description5">Русский танк без экипажа внутри, самый дорогой</string>
+    <string name="hero6">T-54</string>
+    <string name="description6">Советский танк 1947г. лучшая броня для среднего танка в то время</string>
+</resources>
